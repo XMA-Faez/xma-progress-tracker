@@ -114,7 +114,7 @@ body {
   --accent-foreground: oklch(0.98 0.005 0);
   --destructive: oklch(0.62 0.22 30);
   --border: oklch(0.3 0.03 260 / 30%);
-  --input: oklch(0.22 0.025 265 / 50%);
+  --input: oklch(0.22 0.025 265);
   --ring: oklch(0.65 0.18 195 / 30%);
   --chart-1: oklch(0.65 0.18 195);
   --chart-2: oklch(0.65 0.18 180);

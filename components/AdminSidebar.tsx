@@ -16,6 +16,7 @@ import {
   Menu,
   X,
   ExternalLink,
+  LayoutTemplate,
 } from "lucide-react";
 import { createClient } from "@/lib/supabase";
 import Logo from "@/public/XMA-White.svg";
@@ -83,30 +84,36 @@ export function AdminSidebar({ userEmail, userName, profileImage, isAdmin = fals
       active: pathname === "/admin",
     },
     {
-      href: "/admin/my-tasks",
-      icon: FileText,
-      label: "My Tasks",
-      active: pathname === "/admin/my-tasks",
+      href: "/admin/templates",
+      icon: LayoutTemplate,
+      label: "Templates",
+      active: pathname === "/admin/templates",
     },
-    {
-      href: "/admin/task-management",
-      icon: Calendar,
-      label: "Task Management",
-      active: pathname === "/admin/task-management",
-      adminOnly: true,
-    },
-    {
-      href: "/admin/team",
-      icon: Users,
-      label: "Team",
-      active: pathname === "/admin/team",
-    },
-    {
-      href: "/admin/overview",
-      icon: BarChart3,
-      label: "Overview",
-      active: pathname === "/admin/overview",
-    },
+    // {
+    //   href: "/admin/my-tasks",
+    //   icon: FileText,
+    //   label: "My Tasks",
+    //   active: pathname === "/admin/my-tasks",
+    // },
+    // {
+    //   href: "/admin/task-management",
+    //   icon: Calendar,
+    //   label: "Task Management",
+    //   active: pathname === "/admin/task-management",
+    //   adminOnly: true,
+    // },
+    // {
+    //   href: "/admin/team",
+    //   icon: Users,
+    //   label: "Team",
+    //   active: pathname === "/admin/team",
+    // },
+    // {
+    //   href: "/admin/overview",
+    //   icon: BarChart3,
+    //   label: "Overview",
+    //   active: pathname === "/admin/overview",
+    // },
   ];
 
   const sidebarVariants = {

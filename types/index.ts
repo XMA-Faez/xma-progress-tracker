@@ -63,6 +63,18 @@ export interface Client {
   updated_at: string
 }
 
+export interface TaskTemplate {
+  id: string
+  name: string
+  type: TaskType
+  stage: Stage
+  description: string
+  order_index: number
+  is_active: boolean
+  created_at: string
+  updated_at: string
+}
+
 export interface ClientTask extends Task {
   client_id?: string | null
   assigned_to?: string
